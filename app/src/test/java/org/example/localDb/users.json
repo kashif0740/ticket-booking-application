@@ -1,0 +1,29 @@
+[
+  {
+    "user_id": "12345",
+    "name": "kashif murtaza",
+    "hashedPassword": "abc12345",
+    "ticket_booked": [
+      {
+        "source": "Banglore",
+        "destination": "Delhi",
+        "date_of_travel": "2025-11-06T18:30:00Z",
+        "train": {
+          "train_id": "bacs",
+          "train_no": 12345,
+          "seats": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+          ],
+          "stations": {
+            "Banglore": "13:50:00",
+            "Jaipur": "13:50:00",
+            "Delhi": "13:50:00"
+          }
+        }
+      }
+    ]
+  }
+]
